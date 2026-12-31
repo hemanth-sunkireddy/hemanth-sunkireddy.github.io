@@ -8,12 +8,8 @@ Live site: https://hemanth-sunkireddy.github.io
 
 | File | Content |
 |---|---|
-| `index.html` | Introduction and links to the other pages |
-| `experience.html` | Work experience, most recent first |
-| `projects.html` | RookDB, Network File System, Multimodal Video QA |
-| `skills.html` | Languages, tools and databases |
-| `education.html` | Education |
-| `community.html` | Teaching, ACM SIGMOD, E-Cell and hackathons |
+| `index.html` | Introduction, experience summary, projects, skills, education, community and contact, as sections of one page |
+| `experience.html` | Detailed work experience, most recent first |
 
 All pages share `style.css`. The site is plain HTML and CSS, with no build step or dependencies.
 
@@ -27,7 +23,7 @@ Then open http://localhost:8000.
 
 ## Editing
 
-The navigation bar and footer are repeated in every page, so a change to either must be made in all six HTML files.
+The navigation bar and footer are repeated in every page, so a change to either must be made in both HTML files.
 
 ## Deployment
 
